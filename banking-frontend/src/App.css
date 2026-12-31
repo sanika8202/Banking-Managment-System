@@ -1,0 +1,474 @@
+
+
+/* GLOBAL DASHBOARD */
+
+.dashboard-layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background: #f4f7fc;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+    width: 255px;
+    min-width: 255px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 16px;
+    background: #14213d;
+    color: white;
+    transition: all 0.3s ease;
+    overflow-y: auto;
+}
+
+.sidebar.collapsed {
+    width: 85px;
+    min-width: 85px;
+}
+
+.sidebar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 40px;
+}
+
+.sidebar-top h2 {
+    color: white;
+    font-size: 19px;
+    font-weight: 800;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.sidebar-toggle {
+    background: #263c63;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 15px;
+}
+
+.sidebar-toggle:hover {
+    background: #2563eb;
+}
+
+.sidebar-heading {
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 0 0 15px 12px;
+}
+
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar-links a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 12px;
+    border-radius: 9px;
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.sidebar-links a:hover {
+    background: #263c63;
+    color: white;
+}
+
+.sidebar-links a.active {
+    background: #2563eb;
+    color: white;
+    font-weight: 700;
+}
+
+.menu-icon {
+    min-width: 22px;
+    font-size: 19px;
+    text-align: center;
+}
+
+.logout-button {
+    width: 100%;
+    margin-top: auto;
+    padding: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: none;
+    border-radius: 9px;
+    background: #dc3545;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.logout-button:hover {
+    background: #b91c1c;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 35px;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 25px;
+    margin-bottom: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: white;
+    border: 1px solid #e8edf5;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.navbar-title h2 {
+    color: #172554;
+    font-size: 21px;
+    margin: 0 0 5px;
+}
+
+.navbar-title p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+.navbar-profile {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.profile-info {
+    text-align: right;
+}
+
+.profile-info span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.profile-info h3 {
+    color: #172554;
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+/* =========================================
+   WELCOME SECTION
+========================================= */
+
+.welcome-section {
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 16px;
+    color: white;
+
+    background: linear-gradient(
+        120deg,
+        #1e40af,
+        #3b82f6
+    );
+
+    box-shadow: 0 8px 22px rgba(37, 99, 235, 0.15);
+}
+
+.welcome-section h1 {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #e0eaff;
+    font-size: 15px;
+}
+
+/* =========================================
+   INFORMATION CARDS
+========================================= */
+
+.dashboard-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 24px;
+
+    background: white;
+    border: 1px solid #e5eaf2;
+    border-radius: 13px;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: 0.2s;
+}
+
+.info-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.info-card > span {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf1ff;
+    border-radius: 12px;
+    font-size: 26px;
+}
+
+.info-card h3 {
+    color: #172554;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.info-card p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* =========================================
+   BANKING SERVICES
+========================================= */
+
+.section-title {
+    color: #172554;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.service-card {
+    min-height: 205px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+
+    background: white;
+    border: 1px solid #e5eaf2;
+    border-radius: 14px;
+
+    text-decoration: none;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+
+    transition: all 0.25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #93b4ff;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.12);
+}
+
+.service-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 17px;
+    border-radius: 12px;
+    background: #eaf1ff;
+    font-size: 25px;
+}
+
+.service-card h3 {
+    color: #172554;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.service-arrow {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: auto;
+}
+
+/* =========================================
+   INPUTS AND FORMS
+========================================= */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    background: white;
+    color: #1e293b;
+    font-size: 14px;
+    outline: none;
+
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+form button {
+    padding: 12px 22px;
+
+    background: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+form button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   TABLE DESIGN
+========================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+th {
+    padding: 15px;
+    background: #eaf1ff;
+    color: #1e3a8a;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #e5eaf2;
+    text-align: center;
+    font-size: 13px;
+}
+
+tr:hover td {
+    background: #f8faff;
+}
+
+/* =========================================
+   LAPTOP SCREEN
+========================================= */
+
+@media (min-width: 1200px) {
+    .dashboard-main {
+        padding: 35px 45px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1199px) {
+    .dashboard-main {
+        padding: 25px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1023px) {
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+    }
+
+    .dashboard-info {
+        grid-template-columns: 1fr;
+    }
+}
